@@ -1,5 +1,7 @@
 {
     "recommendations": [
-        "xdebug.php-pack"
+        "myml.vscode-markdown-plantuml-preview",
+        "esbenp.prettier-vscode",
+        "jebbs.plantuml"
     ]
 }
